@@ -30,7 +30,7 @@
     "lint": "eslint && prettier --check .",
     "lint:fix": "eslint --fix && prettier --write .",
     "prepare": "simple-git-hooks || true",
-    "release": "commit-and-tag-version",
+    "release": "commit-and-tag-version --config ./changelog.config.mjs",
     "test": "node --run lint && node --run test:spelling",
     "test:spelling": "cspell ."
   },
@@ -39,26 +39,6 @@
       "eslint --fix",
       "prettier --write --ignore-unknown",
       "cspell --no-progress --no-summary"
-    ]
-  },
-  "standard-version": {
-    "types": [
-      {
-        "type": "feat",
-        "section": "Features"
-      },
-      {
-        "type": "fix",
-        "section": "Bug Fixes"
-      },
-      {
-        "type": "docs",
-        "section": "Documentation"
-      },
-      {
-        "type": "chore",
-        "section": "Chores"
-      }
     ]
   },
   "devDependencies": {
