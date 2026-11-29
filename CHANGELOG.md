@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.9.0](https://github.com/KristjanESPERANTO/MMM-Canteen/compare/v2.8.1...v2.9.0) (2026-11-29)
+
+### Added
+
+* **config:** add module config schema ([8e28e94](https://github.com/KristjanESPERANTO/MMM-Canteen/commit/8e28e94954747e7af7b5431aac6407ace88de9a8))
+
+### Chores
+
+* move changelog config to mjs ([0b3a448](https://github.com/KristjanESPERANTO/MMM-Canteen/commit/0b3a4488c53c4b1410d2e551e9b2f1a30365bc43))
+* update devDependencies ([01398e3](https://github.com/KristjanESPERANTO/MMM-Canteen/commit/01398e39a10bf5b61e6128cf3066a501b29eeb57))
+
+### Code Refactoring
+
+* apply new linter rules ([a4a7abe](https://github.com/KristjanESPERANTO/MMM-Canteen/commit/a4a7abe58fb73b11701f23cddb9c8ef604570db6))
+
 ## [2.8.1](https://github.com/KristjanESPERANTO/MMM-Canteen/compare/v2.8.0...v2.8.1) (2026-09-12)
 
 ### Bug Fixes
