@@ -69,7 +69,7 @@ Module.register("MMM-Canteen", {
     if (this.closed) {
       const closed = document.createElement("div");
       closed.classList.add("small");
-      closed.innerHTML = this.translate("CLOSED_MESSAGE", {extraDays: this.extraDays});
+      closed.innerHTML = this.translate("CLOSED_MESSAGE", { extraDays: this.extraDays });
       wrapper.appendChild(closed);
       return wrapper;
     }
@@ -131,7 +131,7 @@ Module.register("MMM-Canteen", {
     const tdPrice = document.createElement("td");
     tdPrice.classList.add("price");
     if (hasPrice) {
-      tdPrice.textContent = meal.prices[this.config.status].toLocaleString("de-DE", {style: "currency", currency: "EUR"});
+      tdPrice.textContent = meal.prices[this.config.status].toLocaleString("de-DE", { style: "currency", currency: "EUR" });
     }
     row.appendChild(tdPrice);
 

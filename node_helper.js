@@ -23,7 +23,7 @@ module.exports = NodeHelper.create({
 
     // Days are requested in parallel; the first day with meals wins
     const dates = [...Array(maxAttempts).keys()].map((extraDays) => this.addDays(startDate, extraDays));
-    const results = await Promise.all(dates.map((date) => this.fetchMealsForDate({identifier, baseURL, payload, date})));
+    const results = await Promise.all(dates.map((date) => this.fetchMealsForDate({ identifier, baseURL, payload, date })));
     const openDay = results.find((result) => result.meals);
 
     if (openDay) {
@@ -45,7 +45,7 @@ module.exports = NodeHelper.create({
     return result;
   },
 
-  async fetchMealsForDate ({identifier, baseURL, payload, date}) {
+  async fetchMealsForDate ({ identifier, baseURL, payload, date }) {
     const dateString = this.formatDate(date);
     const requestURL = `${baseURL}/canteens/${payload.canteen}/days/${dateString}/meals`;
 
@@ -58,7 +58,7 @@ module.exports = NodeHelper.create({
         const meals = await response.json();
         Log.info(`[${identifier}] Received menu for ${dateString}.`);
         Log.debug(`[${identifier}] Meals:`, meals);
-        return {dateString, meals: this.filterMeals(meals, payload)};
+        return { dateString, meals: this.filterMeals(meals, payload) };
       }
 
       if (response.status === 404) {
@@ -70,7 +70,7 @@ module.exports = NodeHelper.create({
       Log.error(`[${identifier}] Error fetching meals for ${dateString}: ${error}`);
     }
 
-    return {dateString, meals: null};
+    return { dateString, meals: null };
   },
 
   async getBaseURL (identifier, canteenId) {
